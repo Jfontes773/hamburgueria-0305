@@ -890,7 +890,7 @@ textarea:focus-visible {
 .btn-outline{color:#fff}
 .tab[aria-selected='true']{color:#2f3819;font-weight:700}
 .cart-item .qty button,.cart-item .remove{color:#2f3819}
-.header .logo img{height:7rem;width:auto;display:block}
+.header .logo img{height:7rem;width:7rem;object-fit:contain;background:#fff;border-radius:50%;padding:.2rem;display:block}
 .link-whatsapp{display:flex;align-items:center;justify-content:center;width:6rem;height:6rem;border-radius:50%;background:#25d366;color:#fff;font-size:3.4rem}
 .addons{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-size:1.4rem;color:#ccc}
 .addons strong{flex:1 0 100%;color:#fff;font-size:1.4rem}
@@ -901,3 +901,11 @@ textarea:focus-visible {
 .pix-qr{display:inline-block;padding:1rem;background:#fff;margin-top:1rem}
 .btn[aria-disabled='true']{color:#2f3819}
 @media (max-width:768px){.home .content h3{font-size:4rem}.header .navbar a{color:#2f3819}}
+
+.ico{width:1em;height:1em;display:block}
+.header .icons div .ico{color:#fff;cursor:pointer;font-size:2.8rem}
+.header .icons div .ico:hover{color:var(--main-color)}
+.header .icons #menu-btn{min-width:3.6rem;min-height:3.6rem;display:none;align-items:center;justify-content:center}
+@media (max-width:768px){.header .icons #menu-btn{display:flex}}
+.link-whatsapp .ico{font-size:3.4rem}
+.footer .social-links a .ico{font-size:3rem}
