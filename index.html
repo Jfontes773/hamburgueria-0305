@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="0305 Hamburgueria: hambúrgueres artesanais com delivery e retirada. Peça pelo WhatsApp e pague com Pix, cartão ou dinheiro." />
+    <link href="style.css" rel="stylesheet" />
+    <title>0305 Hamburgueria</title>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="logo"><img src="images/logo.png" alt="0305 Hamburgueria" /></a>
+      <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">Sobre</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#como-pedir">Como pedir</a>
+        <a href="#cart">Carrinho</a>
+      </nav>
+      <div class="icons">
+        <div class="cart-link">
+          <a href="#cart" aria-label="Ir para o carrinho"><ion-icon name="cart"></ion-icon><span class="cart-count" id="cart-count">0</span></a>
+        </div>
+        <div id="menu-btn" aria-label="Abrir menu"><ion-icon name="menu"></ion-icon></div>
+      </div>
+    </header>
+
+    <div class="caixa-link-whatsapp">
+      <a href="#" data-wa class="link-whatsapp" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp"><ion-icon name="logo-whatsapp"></ion-icon></a>
+    </div>
+
+    <section class="home" id="home">
+      <div class="content">
+        <h3>Nasceu uma ideia, virou sabor.</h3>
+        <p>Hambúrgueres artesanais, pão brioche tostado na chapa e queijo derretendo. Peça pelo WhatsApp e receba em casa ou retire na loja.</p>
+        <p class="horario">Delivery e retirada &bull; Pix, crédito, débito e dinheiro</p>
+        <a href="#menu" class="btn">Ver o cardápio</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h1 class="heading">Sobre a 0305</h1>
+      <div class="row">
+        <div class="image"><img src="images/foto3.png" alt="Bancada da cozinha com hambúrgueres e batatas fritas prontos para entrega" /></div>
+        <div class="content">
+          <h3>Feito na chapa, na hora do seu pedido</h3>
+          <p>A 0305 começou como uma ideia e virou hamburgueria. Cada lanche sai da chapa na hora, com carne suculenta, queijo bem derretido e pão brioche tostado na manteiga.</p>
+          <p>Escolha o seu favorito, monte com adicionais e finalize pelo WhatsApp. Sem fila e sem complicação.</p>
+          <a href="#menu" class="btn">Ver o cardápio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <h1 class="heading">Nosso cardápio</h1>
+      <div class="tabs" id="menu-tabs" role="tablist" aria-label="Categorias do cardápio"></div>
+      <div class="menu-panel" id="menu-panel" role="tabpanel"></div>
+    </section>
+
+    <section class="how" id="como-pedir">
+      <h1 class="heading">Como fazer seu pedido</h1>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><p>Escolha seus hambúrgueres e adicionais.</p></div>
+        <div class="step"><span class="step-num">2</span><p>Complete com porção e bebida.</p></div>
+        <div class="step"><span class="step-num">3</span><p>Escolha entrega ou retirada.</p></div>
+        <div class="step"><span class="step-num">4</span><p>Escolha Pix, cartão ou dinheiro e envie pelo WhatsApp.</p></div>
+      </div>
+    </section>
+
+    <section class="cart" id="cart">
+      <h1 class="heading">Seu carrinho</h1>
+      <div class="cart-box">
+        <div id="cart-items"></div>
+        <div class="cart-options">
+          <label for="cart-name" class="cart-label">Seu nome</label>
+          <input type="text" id="cart-name" class="cart-field" autocomplete="name" placeholder="Nome para o pedido" />
+
+          <fieldset class="delivery">
+            <legend>Como quer receber?</legend>
+            <label><input type="radio" name="delivery" value="Entrega" checked /> Entrega</label>
+            <label><input type="radio" name="delivery" value="Retirada" /> Retirada</label>
+          </fieldset>
+
+          <div id="address-wrap">
+            <label for="cart-address" class="cart-label">Endereço de entrega</label>
+            <input type="text" id="cart-address" class="cart-field" autocomplete="street-address" placeholder="Rua, número, bairro e ponto de referência" />
+          </div>
+
+          <fieldset class="delivery pay-options">
+            <legend>Forma de pagamento</legend>
+            <label><input type="radio" name="pay" value="Pix" checked /> Pix</label>
+            <label><input type="radio" name="pay" value="Cartão de crédito" /> Crédito</label>
+            <label><input type="radio" name="pay" value="Cartão de débito" /> Débito</label>
+            <label><input type="radio" name="pay" value="Dinheiro" /> Dinheiro</label>
+          </fieldset>
+
+          <div id="pay-info" class="pay-info" hidden></div>
+
+          <label for="cart-notes" class="cart-label">Observações</label>
+          <textarea id="cart-notes" rows="3" placeholder="Ponto da carne, retirar algum ingrediente, troco para quanto..."></textarea>
+        </div>
+
+        <div class="cart-total">Total: <span id="cart-total">R$ 0,00</span></div>
+        <p class="cart-error" id="cart-error" role="alert" hidden></p>
+        <div class="cart-actions">
+          <a href="#" id="checkout" class="btn" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+          <button type="button" id="clear-cart" class="btn btn-outline">Limpar carrinho</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-col">
+          <h4 class="heading-footer">0305 Hamburgueria</h4>
+          <ul>
+            <li><a href="#about">Sobre nós</a></li>
+            <li><a href="#menu">Cardápio</a></li>
+            <li><a href="#como-pedir">Como pedir</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="heading-footer">Fale conosco</h4>
+          <ul>
+            <li><a href="#" data-wa target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="#cart">Meu carrinho</a></li>
+            <li>Delivery e retirada</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="heading-footer">Siga-nos</h4>
+          <div class="social-links">
+            <a href="https://instagram.com/0305hamburgueria" target="_blank" rel="noopener" aria-label="Instagram da 0305 Hamburgueria"><ion-icon name="logo-instagram"></ion-icon></a>
+          </div>
+          <p class="insta-handle">@0305hamburgueria</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 0305 Hamburgueria. Todos os direitos reservados.</p></div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
